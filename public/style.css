@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial;background:#071028;color:#e6eef6;direction:rtl}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:linear-gradient(90deg,#072037,#04202e)}
+.brand{font-weight:700}
+.controls select, .controls button{margin-left:8px}
+.container{padding:18px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:12px}
+.kpi{background:#082033;padding:12px;border-radius:10px;text-align:center}
+.kpi .label{color:#9fb7c9}
+.kpi .value{font-size:20px;font-weight:700}
+.charts{display:grid;grid-template-columns:2fr 1fr;gap:12px}
+.card{background:#071827;padding:12px;border-radius:10px}
+.table-wrap{max-height:360px;overflow:auto}
+table{width:100%;border-collapse:collapse}
+th,td{padding:8px;border-bottom:1px solid rgba(255,255,255,0.03);font-size:13px;text-align:center}
+.topPosts .item{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center}
+.modal.hidden{display:none}
+.modal-content{background:#02121a;padding:16px;border-radius:10px;width:420px}
+.modal-content label{display:block;margin:8px 0}
+.modal-actions{display:flex;gap:8px;justify-content:flex-start;margin-top:12px}
+.footer{margin-top:18px;color:#9fb7c9}
+.small{font-size:12px}
+.muted{color:#9fb7c9}
